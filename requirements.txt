@@ -1,0 +1,11 @@
+# Core AI & Audio Processing (Part 1: Ingest)
+torch>=2.1.0
+transformers>=4.40.0
+soundfile>=0.12.1
+scipy>=1.11.0
+numpy>=1.26.0
+tqdm>=4.66.0
+
+# Desktop GUI & Playback (Part 2: Browser)
+PySide6>=6.6.0
+sounddevice>=0.4.6
